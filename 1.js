@@ -10,9 +10,9 @@
     
     try {
         // Fetch page to extract CSRF token
-        const response = await fetch('/teamxs/member/add-member', {
+        alert('POP UP from XSS1 ' + error.message);
                  
     } catch (error) {
-        alert('POP UP from XSS ' + error.message);
+        alert('POP UP from XSS2 ' + error.message);
     }
 })();
